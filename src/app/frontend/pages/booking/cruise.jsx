@@ -2510,7 +2510,7 @@ async function handleCreateBooking() {
                           className="border px-3 py-4 text-center text-sm font-semibold text-blue-700"
                           colSpan="4"
                         >
-                          Please wait here, Loading schedules...
+                          Please wait schedules are loading ...
                         </td>
                       </tr>
                     )}
